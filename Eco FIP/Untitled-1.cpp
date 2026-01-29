@@ -25,7 +25,7 @@ void login() {
     cout << "Password: ";
     cin >> password;
 
-    if (username == "admin" && password == "1234") {
+    if (username == "Loshan" && password == "4567") {
         cout << "Login Successful!" << endl;
         mainMenu();
     } else {

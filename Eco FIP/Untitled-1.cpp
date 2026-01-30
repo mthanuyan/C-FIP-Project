@@ -2,7 +2,7 @@
 #include <fstream>
 using namespace std;
 
-// Function declarations
+// This is the Function Statements
 void login();
 void mainMenu();
 void viewServices();
@@ -25,7 +25,7 @@ void login() {
     cout << "Password: ";
     cin >> password;
 
-    if (username == "Loshan" && password == "4567") {
+    if (username == "Thanuyan Loshan" && password == "4507") {
         cout << "Login Successful!" << endl;
         mainMenu();
     } else {
